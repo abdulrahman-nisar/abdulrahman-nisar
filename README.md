@@ -43,6 +43,7 @@ I'm a passionate Android developer specializing in building modern, scalable, an
 
 ### 📫 How to Reach Me
 - GitHub: [@abdulrahman-nisar](https://github.com/abdulrahman-nisar)
+- Email: abdulrahmannisar6@gmail.com
 - Open to collaboration and interesting Android projects!
 
 ### ⚡ Fun Fact
